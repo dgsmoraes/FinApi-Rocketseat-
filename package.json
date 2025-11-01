@@ -1,0 +1,26 @@
+{
+  "name": "finapi",
+  "version": "1.0.0",
+  "description": "API para gerenciamento financeiro com funcionalidades bancárias básicas",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "api",
+    "finance",
+    "banking",
+    "nodejs",
+    "express"
+  ],
+  "author": "dgsmoraes",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
